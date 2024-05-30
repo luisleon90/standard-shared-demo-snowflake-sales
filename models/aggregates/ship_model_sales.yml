@@ -1,0 +1,15 @@
+models:
+  - name: ship_model_sales
+    description: This model aggregates total sales by shipment mode, allowing analysis of which shipment methods generate the most revenue.
+    columns:
+      - name: ship_mode
+        description: The method of shipment for the order items.
+        tests:
+          - not_null
+      - name: total_sales
+        description: The total sales amount for the order items, aggregated by shipment mode.
+        tests:
+          - not_null
+          - relationships:
+              to: ref('analytics', 'fct_order_items')
+              field: net_item_sales_amount
