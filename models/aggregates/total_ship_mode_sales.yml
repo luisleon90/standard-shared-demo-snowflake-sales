@@ -1,0 +1,8 @@
+models: 
+  - name: total_ship_mode_sales
+    description: The purpose of this model is to calculate the total sales amount for each shipping mode, based only on shipped order items.
+    columns:
+      - name: ship_mode
+        description: The mode of shipping for the order items.
+      - name: total_sales
+        description: The total sales amount for the items shipped using the particular shipping mode.
