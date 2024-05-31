@@ -1,0 +1,9 @@
+models: 
+  - name: ship_mode_sales
+    description: This model aggregates the total sales amount by shipping mode for all shipped order items.
+    columns:
+      - name: ship_mode
+        description: The mode of shipping used for the order items.
+
+      - name: total_sales
+        description: The total sales amount for order items by each shipping mode.
