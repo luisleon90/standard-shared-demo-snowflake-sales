@@ -1,4 +1,10 @@
-select 
+{{
+    config(
+        materialized='table'
+    )
+}}
+
+select
     customer_key
     , count(distinct order_key) as total_orders
     , sum(gross_item_sales_amount) as total_sales_amount
