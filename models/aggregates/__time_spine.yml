@@ -1,5 +1,5 @@
 models:
-  - name: metricflow_time_spine
+  - name: time_spine_daily
     time_spine:
       standard_granularity_column: date_hour # column for the standard grain of your table
     columns:
