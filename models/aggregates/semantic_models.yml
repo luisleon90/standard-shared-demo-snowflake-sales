@@ -6,7 +6,7 @@ semantic_models:
     description: |
       Order fact table at the order level.  This table contains one row
       per order and includes the order key
-    model: ref('fct_orders')
+    model: ref('analytics','fct_orders')
     defaults:
       agg_time_dimension: order_date
     
@@ -51,7 +51,7 @@ semantic_models:
     description: |
       Customer dim table at the individual customer level.  This table contains one row
       per customer and includes the customer key
-    model: ref('dim_customers')
+    model: ref('analytics','dim_customers')
 
     entities:
       - name: customer
@@ -89,7 +89,7 @@ semantic_models:
     description: |
       Line items for an order.  An order_key can be represented multiple times
       in this table
-    model: ref('fct_order_items')
+    model: ref('analytics','fct_order_items')
     defaults:
       agg_time_dimension: order_date
 
