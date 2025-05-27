@@ -11,7 +11,6 @@ with ad_spend as (
 
 
 select
-    advertiser_id,
-    sum(spend) as total_ad_spend
+    advertiser_id
 from ad_spend
 group by advertiser_id
